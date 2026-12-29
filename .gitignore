@@ -4,3 +4,7 @@ dist
 server/public
 vite.config.ts.*
 *.tar.gz
+# Generated output and local caches
+generated_htmls/
+generated_pdfs/
+.firebase/
